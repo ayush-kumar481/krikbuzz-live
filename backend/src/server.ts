@@ -26,7 +26,7 @@ async function startServer(): Promise<void> {
       console.log("[SIMULATOR] Paused via SIMULATOR_ENABLED");
     }
 
-    server.listen(PORT, () => {
+    server.listen(PORT, "0.0.0.0", () => {
       console.log(`Krikbuzz API running at http://localhost:${PORT}`);
       console.log(`WebSocket endpoint: ws://localhost:${PORT}/ws`);
     });
