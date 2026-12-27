@@ -36,6 +36,7 @@ To access it:
 **Admin credentials:** 
 
 email : admin@gmail.com
+
 password : admin123
 
 ## Local Setup
